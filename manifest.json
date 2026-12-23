@@ -1,0 +1,25 @@
+{
+  "name": "รถแข่ง 3D / Turbo Racing 3D",
+  "short_name": "รถแข่ง 3D",
+  "description": "A 3D racing game with nitro, multiple tracks and rankings.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#dc9614",
+  "theme_color": "#dc9614",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
